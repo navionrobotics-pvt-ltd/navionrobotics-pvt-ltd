@@ -39,7 +39,7 @@ We engineer systems that don't just compute — they *move*, *sense*, and *adapt
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <div align="center">
 
@@ -83,7 +83,7 @@ We engineer systems that don't just compute — they *move*, *sense*, and *adapt
 
 Voice processing + edge inference + human-robot interaction — built for education, assistance, and companionship.
 
-### Autonomous Mobile Robot
+###  Autonomous Mobile Robot
 > *Self-navigating platform with real-time mapping, path planning, and obstacle avoidance.*
 
 ROS 2 + LiDAR SLAM + sensor fusion — engineered for dynamic, unstructured environments.
@@ -93,18 +93,36 @@ ROS 2 + LiDAR SLAM + sensor fusion — engineered for dynamic, unstructured envi
 
 ---
 
-##  Services
+##  Services & Products
 
-```
-├──   Robotics Development        — Full-stack robot engineering
-├──   AI Integration              — CV, ML, voice & edge AI
-├──   Embedded Systems            — ESP32, Arduino, RPi, Jetson
-├──   PCB Design                  — Custom electronics & schematics
-├──   3D Printing & Prototyping   — Rapid concept to hardware
-├──   Mechanical Design           — CAD, simulation, validation
-├──  IoT Solutions               — Connected, real-time systems
-└──   Technical Consulting        — Architecture, strategy, R&D
-```
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <h3> Engineering Services </h3>
+      
+-  PCB Design, Development & Printing Services
+-  Custom Software Development
+-  Website & Application Development
+-  AI Solutions
+-  Technical Consulting
+    </td>
+    <td align="center" width="50%">
+      <h3> Products & Platforms </h3>
+      
+-  Companion Bot
+-  Physical AI Platform
+-  SaaS Products
+-  Industrial Robotics
+-  Educational Kits
+-  Daily Life Robots
+    </td>
+  </tr>
+</table>
+
+---
+
+###  Specialization
+**3D Printing & Prototyping** — Rapid concept-to-hardware transformation | **Full-stack development** — From firmware to cloud.
 
 ---
 
@@ -126,7 +144,7 @@ ROS 2 + LiDAR SLAM + sensor fusion — engineered for dynamic, unstructured envi
 
 <br/>
 
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@navionroboticspvtltd@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:navionroboticspvtltd@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/company/navionrobotics)
 [![Website](https://img.shields.io/badge/Website-00d4ff?style=for-the-badge&logo=vercel&logoColor=black)](https://navionrobotics.com)
 
